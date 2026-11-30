@@ -15,3 +15,6 @@ node_modules/
 
 # VS Code settings
 .vscode/
+backend/.env
+backend/instacart.db
+backend/__pycache__/
