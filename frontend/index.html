@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FreshCart – Grocery Delivery</title>
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header>
+  <h1>🥕 FreshCart</h1>
+  <input id="search" placeholder="Search groceries...">
+  <button id="ordersBtn">My Orders</button>
+  <button id="authBtn">Login</button>
+  <button id="cartBtn">🛒 Cart (<span id="cartCount">0</span>)</button>
+</header>
+<nav id="cats"></nav>
+<main id="products" class="grid"></main>
+<section id="ordersView" class="hidden"></section>
+
+<aside id="cart" class="hidden">
+  <h2>Your Cart <button id="closeCart">✕</button></h2>
+  <div id="cartItems"></div>
+  <p class="total">Total: $<span id="cartTotal">0.00</span></p>
+  <input id="address" placeholder="Delivery address">
+  <button id="checkout" class="primary">Place Order</button>
+  <p id="cartMsg"></p>
+</aside>
+
+<div id="modal" class="hidden"><div class="box">
+  <h2 id="modalTitle">Login</h2>
+  <input id="name" placeholder="Name" class="hidden">
+  <input id="email" placeholder="Email">
+  <input id="password" type="password" placeholder="Password">
+  <button id="authSubmit" class="primary">Login</button>
+  <p><a href="#" id="toggleAuth">New here? Register</a> · <a href="#" id="closeModal">Close</a></p>
+  <p id="authMsg"></p>
+</div></div>
+<script src="app.js"></script>
+</body></html>

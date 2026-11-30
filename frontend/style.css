@@ -1,0 +1,20 @@
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,sans-serif;background:#faf8f3;color:#222}
+header{display:flex;gap:10px;align-items:center;padding:12px 20px;background:#0aad0a;color:#fff;flex-wrap:wrap}
+header h1{margin:0;font-size:22px;flex:0 0 auto}header input{flex:1;min-width:150px}
+input{padding:10px;border:1px solid #ccc;border-radius:8px;width:100%;margin:6px 0}
+button{padding:9px 14px;border:0;border-radius:8px;cursor:pointer;background:#fff;color:#0a7a0a;font-weight:600}
+button.primary{background:#0aad0a;color:#fff;width:100%}
+nav{display:flex;gap:8px;padding:12px 20px;overflow-x:auto}
+nav button{background:#fff;border:1px solid #ddd;color:#333;white-space:nowrap}nav button.active{background:#0aad0a;color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:16px;padding:20px}
+.card{background:#fff;border-radius:14px;padding:16px;text-align:center;box-shadow:0 1px 4px #0001}
+.card .e{font-size:54px}.card .p{font-weight:700;margin:6px 0}.card small{color:#777}
+.card button{background:#0aad0a;color:#fff;margin-top:8px;width:100%}
+#cart{position:fixed;right:0;top:0;bottom:0;width:340px;background:#fff;padding:20px;box-shadow:-4px 0 12px #0003;overflow:auto;z-index:5}
+#cart h2{display:flex;justify-content:space-between}
+.line{display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid #eee}
+.line button{padding:3px 9px;background:#eee;color:#333}
+#modal{position:fixed;inset:0;background:#0006;display:flex;align-items:center;justify-content:center;z-index:9}
+.box{background:#fff;padding:24px;border-radius:14px;width:320px}
+#ordersView{padding:20px}.order{background:#fff;border-radius:12px;padding:14px;margin-bottom:12px}
+.hidden{display:none!important}.total{font-weight:700;font-size:18px}#cartMsg,#authMsg{color:#c00}
