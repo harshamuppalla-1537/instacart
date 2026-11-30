@@ -1,4 +1,4 @@
-# FreshCart – Instacart-style Grocery App
+# instacart# FreshCart – Instacart-style Grocery App
 Stack: Flask (backend) + SQLite (database) + HTML/CSS/JS (frontend)
 
 ## Run
