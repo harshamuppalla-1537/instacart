@@ -1,6 +1,6 @@
-Instacart Clone
+**Instacart Clone**
 
-Live Demo
+**Live Demo**
 
 Visit my deployed website:
 
