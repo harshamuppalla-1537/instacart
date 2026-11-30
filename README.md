@@ -1,14 +1,29 @@
-**Instacart Clone**
+#🛒 INSTACART CLONE#
 
-**Live Demo**
+##🚀 LIVE WEBSITE##
 
-Visit my deployed website:
+##"CLICK HERE TO OPEN MY WEBSITE" (https://instacart-gu3i.onrender.com/)##
 
-"Open Instacart Clone" (https://instacart-gu3i.onrender.com/)
-
-Project Description
+#📌 ABOUT THE PROJECT#
 
 An online grocery shopping application built using Python Flask, SQLite, HTML, CSS and JavaScript.
+
+#✨ FEATURES#
+
+- User Registration and Login
+- Grocery Products
+- Product Categories
+- Shopping Cart
+- Order Management
+
+#🛠️ TECHNOLOGIES USED#
+
+- Python
+- Flask
+- SQLite
+- HTML
+- CSS
+- JavaScript
 
 # instacart# FreshCart – Instacart-style Grocery App
 Stack: Flask (backend) + SQLite (database) + HTML/CSS/JS (frontend)
