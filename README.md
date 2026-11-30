@@ -1,14 +1,14 @@
-#🛒 INSTACART CLONE#
+*🛒 INSTACART CLONE*
 
-##🚀 LIVE WEBSITE##
+**🚀 LIVE WEBSITE**
 
-##"CLICK HERE TO OPEN MY WEBSITE" (https://instacart-gu3i.onrender.com/)##
+**"CLICK HERE TO OPEN MY WEBSITE" (https://instacart-gu3i.onrender.com/)**
 
-#📌 ABOUT THE PROJECT#
+*📌 ABOUT THE PROJECT*
 
 An online grocery shopping application built using Python Flask, SQLite, HTML, CSS and JavaScript.
 
-#✨ FEATURES#
+*✨ FEATURES*
 
 - User Registration and Login
 - Grocery Products
@@ -16,7 +16,7 @@ An online grocery shopping application built using Python Flask, SQLite, HTML, C
 - Shopping Cart
 - Order Management
 
-#🛠️ TECHNOLOGIES USED#
+*🛠️ TECHNOLOGIES USED*
 
 - Python
 - Flask
