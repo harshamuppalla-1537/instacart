@@ -2,7 +2,7 @@
 
 **🚀 LIVE WEBSITE**
 
-**"CLICK HERE TO OPEN MY WEBSITE" (https://instacart-gu3i.onrender.com/)**
+**"CLICK HERE TO OPEN MY WEBSITE" (https://instacart-gu3i.onrender.com)**
 
 *📌 ABOUT THE PROJECT*
 
